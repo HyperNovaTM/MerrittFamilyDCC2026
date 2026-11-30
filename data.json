@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T03:51:21Z",
+  "updated": "2026-11-30T23:50:38Z",
   "riders": {
     "60430": {
       "name": "Matthew Merritt",
@@ -18,7 +18,7 @@
     },
     "60433": {
       "name": "Dionne Merritt",
-      "raised": 0.00,
+      "raised": 250.00,
       "goal": 250.00
     }
   }
